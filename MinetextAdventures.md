@@ -5,10 +5,13 @@ MineTest Books
 
 https://forum.minetest.net/viewtopic.php?f=11&t=19611&hilit=Book
 
+
 minetest Mod wiki
 https://forum.minetest.net/viewtopic.php?id=6492
+
 .
 https://github.com/minetest-mods/wiki
+
 
 Install by following the instructions in the Installing mods article on the Minetest wiki, then add wiki to the secure.trusted_mods setting in minetest.conf.
 .
