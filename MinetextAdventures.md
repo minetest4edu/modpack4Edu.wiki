@@ -1,7 +1,9 @@
 Einbindung von Textadventure-Elementen in Minetest
 
 # Mods
-MineTest Books 
+MineTest Books - Journal
+This mod adds a journal to minetest. It's a book that can be accessed from your inventory.
+The journal can be used for adding story to minetest or to write down your personal notes.
 
 https://forum.minetest.net/viewtopic.php?f=11&t=19611&hilit=Book
 
@@ -17,10 +19,24 @@ Install by following the instructions in the Installing mods article on the Mine
 
 .
 in minetest.conf:
+
 secure.trusted_mods = wiki
 
 
+[Modpack] Help [1.2.2] [doc]
 
+by Wuzzy » Thu Nov 17, 2016 21:33
+In-game help about gameplay basics, items and potentionally any other topic of interest. Highly extensible.
+
+https://forum.minetest.net/viewtopic.php?f=11&t=15912
+
+based on ingame help
+
+https://forum.minetest.net/viewtopic.php?f=9&t=15224
+
+
+
+********
 ComputerCraft <-> Textadventure in LUA
 
 Suchlauf
